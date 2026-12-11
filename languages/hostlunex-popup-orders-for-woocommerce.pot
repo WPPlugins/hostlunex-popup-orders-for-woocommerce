@@ -1,0 +1,11 @@
+# Copyright (C) 2026 HostLunex
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: HostLunex Popup Orders for WooCommerce 4.4.1\n"
+"Report-Msgid-Bugs-To: https://hostlunex.com\n"
+"POT-Creation-Date: 2026-12-04T00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: hostlunex-popup-orders-for-woocommerce\n"

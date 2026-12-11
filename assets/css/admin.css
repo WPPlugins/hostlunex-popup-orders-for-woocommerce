@@ -1,0 +1,42 @@
+/* Admin settings layout; loaded only on HostLunex plugin screens. */
+	.wqcp-settings-layout {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 20px;
+		align-items: flex-start;
+	}
+	.wqcp-settings-main {
+		flex: 1 1 560px;
+		min-width: 0;
+	}
+	.wqcp-preview-card {
+		flex: 1 1 280px;
+		max-width: 360px;
+		background: #fff;
+		border: 1px solid #dcdcde;
+		border-radius: 8px;
+		padding: 16px;
+		box-sizing: border-box;
+	}
+	@media (min-width: 961px) {
+		.wqcp-preview-card {
+		position: sticky;
+		top: 36px;
+		}
+	}
+	@media (max-width: 960px) {
+		.wqcp-preview-card {
+		max-width: 100%;
+		width: 100%;
+		}
+		#wqcpSettingsForm .form-table th,
+		#wqcpSettingsForm .form-table td {
+		display: block;
+		width: 100%;
+		padding-left: 0;
+		padding-right: 0;
+		}
+		#wqcpSettingsForm .form-table th {
+		padding-bottom: 4px;
+		}
+	}
